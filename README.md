@@ -17,7 +17,7 @@ Een AI-receptionist die berichten begrijpt, reservaties afhandelt, vragen beantw
 ## Architectuur (op hoofdlijnen)
 Kanalen (WhatsApp / e-mail / website) → AI-classificatie & intentieherkenning (lokale LLM's via LiteLLM) → klant-portaal + dashboard, met de mens in de lus. Cloudflare staat ervoor voor DNS, CDN en security.
 
-*(Gedetailleerde architectuur-/infrastructuurdiagrammen volgen.)*
+Zie [ARCHITECTURE.md](ARCHITECTURE.md) voor de volledige architectuur met diagrammen.
 
 ## Tech-stack
 - **AI:** Claude, Ollama (Gemma/Hermes), LiteLLM, Hermes-agent
